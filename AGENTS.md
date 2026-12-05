@@ -9,7 +9,8 @@ Simulation-only app shell. SvelteKit 2 / Svelte 5 on Cloudflare Pages. Local-fir
 - **Port & URL**: dev `http://localhost:3036` (`vite dev --port 3036 --strictPort`) · produksi `https://server.faishal.id` (Pages project `server-faishal`)
 - **Branch**: `main` = produksi. Kerja di branch task.
 - **Cek**: `pnpm check` (typecheck) sebelum commit.
-- **CLI**: pakai `gh-faishal` dan `wrangler-faishal` — jangan bare `gh`/`wrangler`.
+- **CLI**: pakai `gh-faishal` dan `wrangler-faishal` — jangan bare `gh`/`wrangler`/`cf`.
+- `cf-faishal` — CLI resmi Cloudflare (token sama): DNS, setelan zone/SSL, WAF, cache purge, API apa pun. Deploy/dev tetap `wrangler-faishal`. Jangan pakai `cf` polos. Lihat `~/ops/system/tools/cf.md`.
 - **Larangan**: jangan jalankan `pnpm dev`/`pnpm build` kecuali diminta (§L-1). Tanpa D1/R2/AI bindings. Tanpa Better Auth/Access/Turnstile/Sentry. Jangan buat berkas baru di root repo (§ORG).
 <!-- trace:end -->
 
